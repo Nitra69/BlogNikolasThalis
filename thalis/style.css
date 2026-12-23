@@ -1,0 +1,14 @@
+body{
+    font-size: 18px;
+}
+
+p {
+  line-height: 1.2;
+}
+
+/* For mobile */
+@media (max-width: 786px) {
+  body {
+    font-size: 22px;
+  }
+}

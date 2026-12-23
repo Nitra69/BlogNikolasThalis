@@ -1,4 +1,10 @@
-body {
+#randomize-pos-list {
+  list-style: none;
+  padding: 0;
   margin: 0;
-  overflow: hidden;
+}
+
+#randomize-pos-list li {
+  position: absolute;
+  padding: 8px 12px;
 }
